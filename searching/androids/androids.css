@@ -7,3 +7,12 @@
 body {
     padding: 8%;
 }
+.voltar {
+    display: inline-block;
+    margin-top: 5%;
+    border: dashed;
+    border-color: #00FF41;
+    font-family: 'Xanh Mono', monospace;
+    padding: 10px;
+    text-decoration: none;
+}

@@ -43,7 +43,7 @@ button {
 
 #YESearth {
   border: 10px solid;
-  border-image: url(/-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
+  border-image: url(../-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
   color: black;
   padding: 15px;
   background-color: white;
@@ -51,14 +51,14 @@ button {
 
 #edibles {
   border: 10px solid;
-  border-image: url(/-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
+  border-image: url(../-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
   color: black;
   background-color: white;
 }
 
 #infertile {
   border: 10px solid;
-  border-image: url(/-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
+  border-image: url(../-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
   color: black;
   background-color: white;
 }
@@ -66,14 +66,14 @@ button {
 #androids {
   background-color: white;
   border: 10px solid;
-  border-image: url(/-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
+  border-image: url(../-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
   color: black;
 }
 
 #cloud {
   background-color: white;
   border: 10px solid;
-  border-image: url(/-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
+  border-image: url(../-IMG/folders-interface-symbol-of-stroke_icon-icons.com_57830.png) 90 round;
   color: black;
 }
 

@@ -38,9 +38,8 @@ function move() {
       if (width >= 100) {
         clearInterval(id);
         i = 0;
-        
-        var buttonsDiv = document.getElementById('buttons-div')
-        buttonProps.forEach(({id, text, route}) => createNavigationButton(id, text, route, buttonsDiv))
+        try { sessionStorage.setItem('arquivosCarregados', '1') } catch (e) {}
+        showFiles()
 
       } else {
         width++;
@@ -50,6 +49,25 @@ function move() {
     }
   }
 } 
+
+function showFiles() {
+    var buttonsDiv = document.getElementById('buttons-div')
+    if (buttonsDiv.children.length > 0) return
+    buttonProps.forEach(({id, text, route}) => createNavigationButton(id, text, route, buttonsDiv))
+}
+
+// Ao voltar de um arquivo, mostra os arquivos já carregados
+document.addEventListener('DOMContentLoaded', function () {
+    var carregados = false
+    try { carregados = sessionStorage.getItem('arquivosCarregados') === '1' } catch (e) {}
+    if (carregados) {
+        var elem = document.getElementById('myBar')
+        elem.style.width = '100%'
+        elem.innerHTML = '100%'
+        i = 1
+        showFiles()
+    }
+})
 
 function createNavigationButton(id, text, route, parent) {
     var button = document.createElement('button')
