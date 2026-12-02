@@ -1,4 +1,4 @@
 const newPageButton = document.getElementById('final')
     newPageButton.addEventListener('click', (event) => {
     event.preventDefault()
-    window.location.replace('/final/final.html')})
+    window.location.replace('../../../../final/final.html')})

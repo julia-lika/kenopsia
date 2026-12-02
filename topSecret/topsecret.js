@@ -21,7 +21,7 @@ formulario.addEventListener('submit', function (evento) {
         const newPageButton = document.getElementById('new-page-button')
         newPageButton.addEventListener('click', (event) => {
         event.preventDefault()
-        window.location.replace('/topSecret/truth/truth.html')
+        window.location.replace('truth/truth.html')
     })} else {
         let novaLinha = document.createElement('div')
         divTexto.appendChild(novaLinha)
